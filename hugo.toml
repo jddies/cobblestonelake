@@ -1,9 +1,9 @@
 # Base settings
-baseURL       = "https://jddies.github.io/cobblestonelake/"
+baseURL       = "https://visitcobblestonelake.com/"
 languageCode  = "en-us"
 title         = "Cobblestone Lake Subdivision"
 theme         = "ananke"
-relativeURLs  = true
+relativeURLs  = false
 canonifyURLs  = true
 pagination = { pagerSize = 10 }
 
@@ -21,19 +21,19 @@ pagination = { pagerSize = 10 }
   [[menu.main]]
     identifier = "view-lots"
     name       = "View Lots"
-    url        = "/lots/"
+    url        = "/lot-pricing/"
     weight     = 1
 
   [[menu.main]]
     identifier = "community-rules"
     name       = "Community Rules"
-    url        = "/community-rules/"
+    url        = "/covenants-and-plat/"
     weight     = 2
 
   [[menu.main]]
     identifier = "contact"
     name       = "Contact Us"
-    url        = "/contact/"
+    url        = "/contact-us/"
     weight     = 3
 [markup.goldmark.renderer]
 unsafe = true
