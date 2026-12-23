@@ -26,6 +26,14 @@
   </head>
 
   <body class="ma0 {{ $.Param "body_classes" | default "avenir bg-near-white" }} {{ hugo.Environment | default "production" }}">
+    {{ if .Site.Menus.main }}
+    <nav style="background:#1b4332; padding:0.75rem 1rem; text-align:center;">
+      {{ range .Site.Menus.main }}
+        <a href="{{ .URL }}" style="color:#fff; text-decoration:none; margin:0 0.85rem; font-weight:600;">{{ .Name }}</a>
+      {{ end }}
+    </nav>
+    {{ end }}
+
     <!-- Banner -->
     <div style="position: relative; text-align: center; margin-bottom: 2rem;">
       <img src="/images/banner.jpg" alt="Cobblestone Lake Banner" style="width: 100%; max-height: 300px; object-fit: cover; filter: brightness(0.7);">
